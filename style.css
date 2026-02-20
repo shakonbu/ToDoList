@@ -1,0 +1,242 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  /* justify-content: center; */
+  /* align-items: center; */
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: 600;
+}
+ul {
+  width: 40%;
+  min-width: 20em;
+  max-height:150px;
+  border-radius: 2em;
+  /* box-shadow: .1em .1em 1em palegoldenrod; */
+  padding: 1em;
+  /* background: peachpuff; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  list-style-type: none;
+  overflow: auto;
+
+}
+
+/* Width of the entire scrollbar */
+ul::-webkit-scrollbar {
+  width: 5px; /* Set a specific width */
+}
+
+/* The track (background) of the scrollbar */
+ul::-webkit-scrollbar-track {
+  background: #f1f1f1; /* Light gray background */
+  border-radius: 10px;
+}
+
+/* The draggable handle (thumb) */
+ul::-webkit-scrollbar-thumb {
+  background: #c5cbe4; /* Darker gray handle */
+  border-radius: 5px;
+}
+
+/* The handle on hover */
+ul::-webkit-scrollbar-thumb:hover {
+  background: #c5cbe4;
+}
+/* Each 'li' has two items and they are '.task' and 'button' below */
+li {
+  width: 100%;
+  height: 100%;
+  padding: 0 .5em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+textarea{
+    margin-left: 45px !important;
+    border: 0px solid !important;
+    border-radius: 15px !important;
+    height:20px !important;
+    resize:none !important;
+    box-sizing:border-box !important;
+    font-size:smaller !important;
+}
+/* This is for the task text */
+.task {
+  padding: 1em;
+  width: 90%;
+  display: flex;
+  align-items: center;
+  font-size:small;
+}
+.checked  {
+  text-decoration: line-through;
+  opacity: .5;
+}
+.congrats{
+  margin-left:50px;
+  margin-top:50px;
+  width:200px;
+  height:100px;
+  background-image:url('Great-Work-Gif.webp');
+  background-size:cover;
+  align-items:center;
+  justify-content:center;
+  /* display:none; */
+  position:fixed;
+}
+.allTaskCongrats{
+   margin-left:550px !important;
+  margin-top:-450px;
+  width:400px;
+  height:300px;
+  background-image:url('Happy-congrat.webp');
+  background-size:cover;
+  align-items:center;
+  justify-content:center;
+  /* display:none; */
+  position:fixed;
+}
+/* This is for the button */
+button {
+  width: 1.70em;
+  height: 1.70em;
+  display: block;
+  background: #c5cbe4;
+  outline: none;
+  border: none;
+  border-radius: 50% !important;
+  transition: transform 0.3s ease;
+  /* margin-left:24px !important; */
+}
+.btnDone {
+  width: 1.5em !important;
+  height: 1.5em !important;
+  /* display: block; */
+  background: #c5cbe4;
+  color: #fff;
+  margin-left:5px !important;
+}
+.chkTog{
+    /* margin-bottom: 5px !important; */
+    
+}
+.fa{
+  color:white;
+}
+.alignList{
+    margin-bottom: 0 !important;
+    margin-top: 0 !important;
+    padding: 0 !important;
+    height: 25px !important;
+}
+.mic{
+  margin-left:24px !important;
+}
+#userText{
+    min-width: 100%;
+    border-radius: 1em;
+}
+.divHeading {
+  /* background-color:#E491C9; */
+  padding-left:5px;
+  padding-right:5px;
+  text-align: center;
+  z-index: 1000;
+  display: inline-block;
+  transform: translateX(-50%);
+  left: 50%;
+  position: relative;
+  background-image: url(—Pngtree—old\ texture\ wrinkled\ paper\ texture_5529673.png);
+  border-radius:5px;
+  font-family:'Dancing Script';
+  box-shadow: 0 4px 30px #E491C9;
+backdrop-filter: blur(15px);
+-webkit-backdrop-filter: blur(1px);
+border: 2px solid rgba(255, 255, 255, 0.3);
+ transition: transform 0.3s ease;
+}
+.divBody{
+  padding: 20px;
+  /* border: 1px solid rgba(64,189,233,0.42); */
+  position: relative;
+  margin-top: -10px;
+  height:250px;
+  border-radius: 2rem;
+  /* background-color: peachpuff; */
+  /* opacity:80%; */
+  /* overflow: scroll; */
+  /* backdrop-filter: blur(10px); */
+
+  /* background: rgba(255, 255, 255, 0.2); */
+/* border-radius: 16px; */
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(15px);
+-webkit-backdrop-filter: blur(1px);
+border: 1px solid rgba(255, 255, 255, 0.3);
+ transition: transform 0.3s ease;
+ font-weight:small;
+}
+.taskDiv{
+     transition: transform 0.3s ease;
+}
+.taskDiv:hover{
+    transform: scale(1.15);
+    transform-origin:bottom right;
+}
+button:hover{
+    transform: scale(1.15);
+    transform-origin:bottom right;
+    border: 3px solid rgba(150, 14, 139, 0.86);
+    /* border-color:rgba(150, 14, 139, 0.86); */
+}
+.btnDone:focus,.btnDone:hover
+{
+  border:0px;
+}
+button:focus {
+  /* Styles to apply when the button is focused */
+   transform: scale(1.15);
+    transform-origin:bottom right;
+    border: 3px solid rgba(150, 14, 139, 0.86);
+}
+.banner{
+    /* background-image: url(banner3.png); */
+    width:100%;
+    height: 60%;
+    position: absolute;
+    /* margin-left: 15% !important; */
+    /* background-repeat: no-repeat;
+    margin-top: -5% !important;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(15px);
+-webkit-backdrop-filter: blur(1px);
+border: 1px solid rgba(255, 255, 255, 0.3);
+background-size: cover; */
+
+}
+.mainDiv{
+    background-image: url(rainbow\ unicorn\ bg.jpg);
+    position: absolute;
+    background-repeat: no-repeat;
+    height: max-content;
+    background-size: cover;
+}
+.Row1Div{
+    margin-top: 12% !important;
+    position: relative;
+    margin-left:5% !important;
+    margin-right:5% !important;
+}
+.Row2Div{
+    margin-top: 1% !important;
+    position: relative;
+    margin-left:5% !important;
+    margin-right:5% !important;
+}

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>    
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Edu+SA+Beginner:wght@400..700&family=Homemade+Apple&family=Merienda:wght@300..900&family=Roboto+Slab:wght@100..900&family=Space+Grotesk:wght@300..700&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">   
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</head>
+<body>
+    
+        
+        <!-- <div class="backToTop">
+            <a href="#top"><i class="fa fa-chevron-circle-up" style="font-size:2.5rem"  data-bs-toggle="tooltip" title="Scroll me to top!"></i></a>
+        </div> -->
+        <div class="container-fluid mainDiv">            
+            <div class="row banner">
+                <h1 style="padding-left:500px;margin-top:70px;font-size:80px;font-family:Homemade Apple;color:rgba(150, 14, 139, 0.86); text-shadow: 5px 5px 10px rgba(211, 34, 161, 0.5)">To Do List</h1>
+            </div>
+           
+            <div class="row Row1Div">                
+                <div class="col-sm-4">
+                    <div class="taskDiv" id="persDiv">
+                    <div class="divHeading">
+                        Personal
+                    </div>
+                    <div class="divBody">
+                        <!-- <div style="overflow: scroll;"> -->
+                            <div id="persCongrats" class="congrats" style="display:none"></div>                            
+                        <div Class="row">                
+                            <div class="col-sm-12">
+                                <ul id="tasks1">
+                                </ul>
+                            </div>                
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-8">
+                                <textarea id="userText1" val="" type="textarea" class="form-control" rows="1" cols="27" placeholder="type here to add task"> </textarea>
+                            </div>
+                            <div class="col-sm-1 mic">
+                                <button onclick="startRecording('userText1','tasks1')"><i class="fa fa-microphone"></i></button>
+                            </div>
+                            <div class="col-sm-1">    
+                                <button id="addTask1" onclick="AddTask('userText1','tasks1')"><i class="fa fa-paper-plane"></i></button>
+                            </div>
+                        </div>
+                        <!-- </div> -->
+                    </div>
+                    </div>
+                </div>     
+                <div class="col-sm-4">
+                    <div class="taskDiv" id="workDiv">
+                    <div class="divHeading">
+                        Work
+                    </div>
+                    <div class="divBody">
+                        <div id="workCongrats" class="congrats" style="display:none"></div>
+                        <div Class="row">                
+                            <div class="col-sm-12">
+                                <ul id="tasks2">
+                                </ul>
+                            </div>                
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-8">
+                                <textarea id="userText2" val="" type="textarea" class="form-control" rows="1" cols="27" placeholder="type here to add task"></textarea>
+                            </div>
+                            <div class="col-sm-1 mic">
+                                <button onclick="startRecording('userText2','tasks2')"><i class="fa fa-microphone"></i></button>
+                            </div>
+                            <div class="col-sm-1">    
+                                <button id="addTask2" onclick="AddTask('userText2','tasks2')"><i class="fa fa-paper-plane"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>                
+                <div class="col-sm-4">
+                    <div class="taskDiv" id="billsDiv">
+                    <div class="divHeading">
+                        Bills
+                    </div>
+                    <div class="divBody">
+                        <div id="billsCongrats" class="congrats" style="display:none"></div>
+                        <div Class="row">                
+                            <div class="col-sm-12">
+                                <ul id="tasks3">
+                                </ul>
+                            </div>                
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-8">
+                                <textarea id="userText3" val="" type="textarea" class="form-control" rows="1" cols="27" placeholder="type here to add task"></textarea>
+                            </div>
+                            <div class="col-sm-1 mic">
+                                <button onclick="startRecording('userText3','tasks3')"><i class="fa fa-microphone"></i></button>
+                            </div>
+                            <div class="col-sm-1">    
+                                <button id="addTask3" onclick="AddTask('userText3','tasks3')"><i class="fa fa-paper-plane"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>                           
+            </div>
+             <div class="row Row2Div">                
+                <div class="col-sm-4">
+                    <div class="taskDiv" id="bklistDiv">
+                    <div class="divHeading">
+                        Bucket List
+                    </div>
+                    <div class="divBody">
+                        <div id="buckCongrats" class="congrats" style="display:none"></div>
+                        <div Class="row">                
+                            <div class="col-sm-12">
+                                <ul id="tasks4">
+                                </ul>
+                            </div>                
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-8">
+                                <textarea id="userText4" val="" type="textarea" class="form-control" rows="1" cols="27" placeholder="type here to add task"></textarea>
+                            </div>
+                            <div class="col-sm-1 mic">
+                                <button onclick="startRecording('userText4','tasks4')"><i class="fa fa-microphone"></i></button>
+                            </div>
+                            <div class="col-sm-1">    
+                                <button id="addTask4" onclick="AddTask('userText4','tasks4')"><i class="fa fa-paper-plane"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>     
+                <div class="col-sm-4">
+                    <div class="taskDiv" id="bdayDiv">
+                    <div class="divHeading">
+                        Birthdays & Anniversaries
+                    </div>
+                    <div class="divBody">
+                        <div id="bdaysCongrats" class="congrats" style="display:none"></div>
+                        <div Class="row">                
+                            <div class="col-sm-12">
+                                <ul id="tasks5">
+                                </ul>
+                            </div>                
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-8">
+                                <textarea id="userText5" val="" type="textarea" class="form-control" rows="1" cols="27" placeholder="type here to add task"></textarea>
+                            </div>
+                            <div class="col-sm-1 mic">
+                                <button onclick="startRecording('userText5','tasks5')"><i class="fa fa-microphone"></i></button>
+                            </div>
+                            <div class="col-sm-1">    
+                                <button id="addTask5" onclick="AddTask('userText5','tasks5')"><i class="fa fa-paper-plane"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>                
+                <div class="col-sm-4">
+                    <div class="taskDiv" id="tripsDiv">
+                    <div class="divHeading">
+                        Trips Planner
+                    </div>
+                    <div class="divBody">
+                        <div id="tripsCongrats" class="congrats" style="display:none"></div>
+                        <div Class="row">                
+                            <div class="col-sm-12">
+                                <ul id="tasks6">
+                                </ul>
+                            </div>                
+                        </div>
+                        <div class="row">
+                            <div class="col-sm-8">
+                                <textarea id="userText6" val="" type="textarea" class="form-control" rows="1" cols="27" placeholder="type here to add task"></textarea>
+                            </div>
+                            <div class="col-sm-1 mic">
+                                <button onclick="startRecording('userText6','tasks6')"><i class="fa fa-microphone"></i></button>
+                            </div>
+                            <div class="col-sm-1">    
+                                <button id="addTask6" onclick="AddTask('userText6','tasks6')"><i class="fa fa-paper-plane"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>                           
+            </div>
+            <div class="row">
+                <div class="col-sm-8">
+                    <div id="allCongrats" class="allTaskCongrats" style="display:none"></div>        
+                </div>             
+            </div>
+        </div>
+    
+</body>
+</html>
+
